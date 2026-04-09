@@ -1,0 +1,24 @@
+# CHANGES.log
+
+## Change History
+
+[2026-04-09] [CONFIG] Configured GitHub Actions and Dependabot
+- Files: .github/workflows/ci.yml (new), .github/dependabot.yml (new)
+- Added CI workflow: frontend tests (npm), backend tests (pytest with coverage)
+- Configured Dependabot: npm, pip, and GitHub Actions dependency updates
+- Scheduled weekly updates on Mondays with proper labels and commit prefixes
+- Ready to activate once pushed to GitHub
+
+[2026-04-09] [FEATURE] Added install-github-app skill
+- Files: .claude/skills/install-github-app/SKILL.md (new)
+- Created comprehensive guide for installing and configuring GitHub Apps
+- Includes setup instructions for Actions, Dependabot, and third-party apps
+- Covers verification, troubleshooting, and project-specific recommendations
+- Provides example workflows for CI and Dependabot configuration
+
+[2026-04-09] [DOCS] Added systematic documentation guidelines to CLAUDE.md
+- Files: CLAUDE.md:5-49
+- Added "Maintaining This Document" section with guidelines for when/what/how to document
+- Added "Change Log" section requiring CHANGES.log for tracking all modifications
+- Established format: date, type, description, files affected, and entry types
+- Purpose: Ensure project documentation stays current and changes are tracked chronologically
